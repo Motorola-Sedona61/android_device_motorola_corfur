@@ -245,13 +245,15 @@ vendor/firmware/st21nfc_fw7.bin
 vendor/etc/vhw.xml
 
 # Sensor - configs
-vendor/etc/sensors/config/ak991x_0.json
+vendor/etc/sensors/config/corfup_mn78xxx_0.json
+vendor/etc/sensors/config/corfup_stk3a5x_0.json
 vendor/etc/sensors/config/holi_default_sensors.json
-vendor/etc/sensors/config/holi_lsm6dso_0.json
 vendor/etc/sensors/config/holi_power_0.json
-vendor/etc/sensors/config/icm4x6xx.json
+vendor/etc/sensors/config/icm4x6xa.json
+vendor/etc/sensors/config/lsm6dso.json
 vendor/etc/sensors/config/mmc56x3x_0.json
 vendor/etc/sensors/config/mot_camgest.json
+vendor/etc/sensors/config/mxg4300_0.json
 vendor/etc/sensors/config/sns_amd.json
 vendor/etc/sensors/config/sns_amd_sw_disabled.json
 vendor/etc/sensors/config/sns_amd_sw_enabled.json
@@ -268,9 +270,6 @@ vendor/etc/sensors/config/sns_smd.json
 vendor/etc/sensors/config/sns_tilt_sw_enabled.json
 vendor/etc/sensors/config/sns_tilt_to_wake.json
 vendor/etc/sensors/config/sns_wrist_pedo.json
-vendor/etc/sensors/config/stk3a5x_0.json
-vendor/etc/sensors/config/stk3a5x_0_DVT1.json
-vendor/etc/sensors/config/stk3a5x_0_DVT2.json
 vendor/etc/sensors/sns_reg_config
 
 # Thermal engine - configs

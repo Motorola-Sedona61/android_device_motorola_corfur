@@ -20,8 +20,5 @@ ro.surface_flinger.set_idle_timer_ms=500
 ro.surface_flinger.uclamp.min=512
 ro.surface_flinger.use_smart_90_for_video=false
 
-# Sensors
-ro.vendor.sensors.mot_ltv=true
-
 # NFC
 persist.vendor.nfc.st.multisim_fw_config=true

@@ -25,6 +25,20 @@ on post-fs-data
     chmod 0644 /sys/class/power_supply/cp-standalone/voltage_now
     chmod 0664 /sys/bus/iio/devices/iio:device5/in_index_sc8549_cp_enable_input
 
+on boot
+    chown system system /sys/class/capsense/reset
+    chown system system /sys/class/capsense/int_state
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch0/enable
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch0/poll_delay
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch1/enable
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch1/poll_delay
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch2/enable
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch2/poll_delay
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch3/enable
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch3/poll_delay
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/enable
+    chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/poll_delay
+
 service capsense_reset /vendor/bin/capsense_reset
     class core
     user system
