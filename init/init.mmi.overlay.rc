@@ -1,3 +1,5 @@
+import /vendor/etc/init/hw/init.vendor.st21nfc.rc
+
 on post-fs
     # Sensors
     chown system system /sys/class/touchscreen/primary/double_tap_enabled

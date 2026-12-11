@@ -236,13 +236,14 @@ system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
 # NFC - configs
-vendor/etc/libnfc-nci.conf
-vendor/etc/libnfc-sec-vendor.conf
+vendor/etc/libnfc-hal-st.conf
+vendor/etc/libnfc-nci-st.conf
+vendor/etc/st21nfc_conf_ds.txt
+vendor/etc/st21nfc_conf_ss.txt
 
 # NFC firmware
-vendor/etc/sec_s3nrn4v_hwreg.bin
-vendor/etc/sec_s3nrn4v_swreg.bin
-vendor/firmware/sec_s3nrn4v_firmware.bin
+vendor/firmware/st21nfc_fw.bin
+vendor/firmware/st21nfc_fw7.bin
 
 # OEM
 vendor/etc/vhw.xml

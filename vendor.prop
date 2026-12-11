@@ -22,3 +22,6 @@ ro.surface_flinger.use_smart_90_for_video=false
 
 # Sensors
 ro.vendor.sensors.mot_ltv=true
+
+# NFC
+persist.vendor.nfc.st.multisim_fw_config=true
