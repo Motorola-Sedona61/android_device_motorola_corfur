@@ -214,8 +214,8 @@ vendor/lib64/camera/com.qti.tuned.mot_rhodep_s5kjn1.bin
 vendor/lib64/camera/com.qti.tuned.mot_rhodep_s5kjn1_2nd.bin
 
 # Display calibration data
-vendor/etc/qdcm_calib_data_mipi_mot_cmd_csot_1080p_dsc_655.xml
-vendor/etc/qdcm_calib_data_mipi_mot_cmd_tm_1080p_dsc_655.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_visionox_1080p_647.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_visionoxrm_1080p_647.xml
 
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-focalservice
