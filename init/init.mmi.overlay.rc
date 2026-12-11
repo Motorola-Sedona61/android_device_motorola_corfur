@@ -38,6 +38,8 @@ on boot
     chown root input /sys/class/sensors/Moto\ CapSense\ Ch3/poll_delay
     chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/enable
     chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/poll_delay
+    chown system system /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
+    chmod 0660 /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
 
 service capsense_reset /vendor/bin/capsense_reset
     class core
