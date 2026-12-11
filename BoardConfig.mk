@@ -3,11 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/motorola/rhodep
+DEVICE_PATH := device/motorola/corfur
 
-# Kernel: the shared sm6375 6.1 Image and base DTB, with the rhodep DTBO and
-# board modules.
-KERNEL_PREBUILT_PATH := device/motorola/rhodep-kernel/6.1
+# Kernel
+KERNEL_PREBUILT_PATH := device/motorola/corfur-kernel/6.1
 
 # Inherit from motorola sm6375-common
 include device/motorola/sm6375-common/BoardConfigCommon.mk
@@ -16,8 +15,8 @@ include device/motorola/sm6375-common/BoardConfigCommon.mk
 AUDIO_FEATURE_ENABLED_EXT_AMPLIFIER := true
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := rhodep
-BOARD_KERNEL_CMDLINE += androidboot.hab.product=rhodep androidboot.hab.cid=50 androidboot.hab.csv=29
+TARGET_BOOTLOADER_BOARD_NAME := corfur
+BOARD_KERNEL_CMDLINE += androidboot.hab.product=corfur
 
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
@@ -51,4 +50,4 @@ BOARD_AVB_ROLLBACK_INDEX := 29
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 29
 
 # inherit from the proprietary version
-include vendor/motorola/rhodep/BoardConfigVendor.mk
+include vendor/motorola/corfur/BoardConfigVendor.mk

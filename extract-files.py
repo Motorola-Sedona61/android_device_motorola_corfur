@@ -20,7 +20,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/rhodep',
+    'device/motorola/corfur',
     'device/motorola/sm6375-common',
     'hardware/motorola',
     'hardware/qcom-caf/common/libqti-perfd-client',
@@ -70,7 +70,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'rhodep',
+    'corfur',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

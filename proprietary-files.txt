@@ -1,5 +1,3 @@
-# All unpinned blobs are extracted from rhodep_g T1SUS33.1-124-6-16
-
 # ACDB Data
 vendor/etc/acdbdata/Bluetooth_cal.acdb
 vendor/etc/acdbdata/General_cal.acdb
