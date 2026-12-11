@@ -21,6 +21,7 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
 # Inherit from motorola sm6375-common
+MOTOROLA_USES_VIRTUAL_AB := false
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
 # Overlays
