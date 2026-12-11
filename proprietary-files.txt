@@ -214,20 +214,16 @@ vendor/etc/qdcm_calib_data_mipi_mot_vid_visionox_1080p_647.xml
 vendor/etc/qdcm_calib_data_mipi_mot_vid_visionoxrm_1080p_647.xml
 
 # Fingerprint
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-focalservice
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-ets
-vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-focalservice.rc
-vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-ets2.rc
-vendor/etc/init/init.ets.rc
-vendor/lib64/hw/fingerprint.focaltech.default.so
-vendor/lib64/libRbsFlow.so
-vendor/lib64/libets_teeclient_v2.so
-vendor/lib64/vendor.egistec.hardware.fingerprint@4.0.so
-vendor/lib64/vendor.focaltech.fingerprint@1.0.so
-vendor/usr/idc/uinput-egis.idc
-vendor/usr/idc/uinput-focal.idc
-vendor/usr/keylayout/uinput-egis.kl
-vendor/usr/keylayout/uinput-focal.kl
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc
+vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-goodixservice.rc
+vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-fpc2.rc
+vendor/lib64/hw/fingerprint.goodix.default.so
+vendor/lib64/com.fingerprints.extension@1.0.so
+vendor/lib64/libgf_ca.so
+vendor/lib64/libgf_hal.so
+vendor/lib64/libgoodixhwfingerprint.so
+vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@3.0.so
 
 # HotwordEnrollment
 product/priv-app/HotwordEnrollmentOKGoogleHEXAGON/HotwordEnrollmentOKGoogleHEXAGON.apk

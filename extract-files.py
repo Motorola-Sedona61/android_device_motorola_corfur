@@ -50,10 +50,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libui.so', 'libui-v34.so'),
     'vendor/lib64/hw/camera.qcom.so': blob_fixup()
         .replace_needed('libsnsapi.so', 'libsnsapi-stock.so'),
-    # Linux 6.1 has no /dev/ion; the common shim serves these from DMA-BUF heaps.
     (
+        'vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc',
         'vendor/lib64/libacdbloader.so',
-        'vendor/lib64/libets_teeclient_v2.so',
+        'vendor/lib64/libgf_ca.so',
     ): blob_fixup()
         .replace_needed('libion.so', 'libion_qsecom_shim.so'),
     'vendor/etc/thermal-engine-corfur.conf': blob_fixup()

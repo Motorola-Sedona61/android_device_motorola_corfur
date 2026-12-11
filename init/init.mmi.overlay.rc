@@ -15,6 +15,9 @@ on charger
         mmi-smbcharger-iio mmi_sc8549 mmi_parallel_charger_iio qpnp_adaptive_charge
 
 on post-fs-data
+    exec_start vendor.ident-fps-overlay-sh
+    chown system system /dev/fpsensor
+    chmod 0660 /dev/fpsensor
     chown system system /sys/devices/platform/soc/soc:fm_wcn39x0/elna_en
     chmod 0660 /sys/devices/platform/soc/soc:fm_wcn39x0/elna_en
     chown system system /sys/class/power_supply/cp-standalone/voltage_now
