@@ -1,7 +1,8 @@
 import /vendor/etc/init/hw/init.vendor.st21nfc.rc
 
 on post-fs
-    # Sensors
+    chown system system /sys/devices/platform/soc/4804000.ufshc/clkgate_enable
+    chown system system /sys/devices/platform/soc/4804000.ufshc/devfreq/4804000.ufshc/min_freq
     chown system system /sys/class/touchscreen/primary/double_tap_enabled
     chown system system /sys/class/touchscreen/primary/double_tap_pressed
 
