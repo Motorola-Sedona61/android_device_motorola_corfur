@@ -6,14 +6,21 @@ on post-fs
     chown system system /sys/class/touchscreen/primary/double_tap_enabled
     chown system system /sys/class/touchscreen/primary/double_tap_pressed
 
-# Linux 6.1 keeps every vendor module in /vendor/lib/modules.
 on fs
     exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules \
-        goodix_brl_mmi mmi_charger bq2597x_mmi_iio mmi_discrete_charger_class sgm4154x_charger bq2589x_charger mmi_discrete_charger qpnp_adaptive_charge tcpc_class tcpc_rt1711h tcpc_sgm7220 rt_pd_manager mmi_discrete_turbo_charger
+        mmi-smbcharger-iio mmi_sc8549 mmi_parallel_charger_iio qpnp_adaptive_charge fm_ctrl
 
 on charger
     exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules \
-        mmi_charger bq2597x_mmi_iio mmi_discrete_charger_class sgm4154x_charger bq2589x_charger mmi_discrete_charger qpnp_adaptive_charge tcpc_class tcpc_rt1711h tcpc_sgm7220 rt_pd_manager mmi_discrete_turbo_charger
+        mmi-smbcharger-iio mmi_sc8549 mmi_parallel_charger_iio qpnp_adaptive_charge
+
+on post-fs-data
+    chown system system /sys/devices/platform/soc/soc:fm_wcn39x0/elna_en
+    chmod 0660 /sys/devices/platform/soc/soc:fm_wcn39x0/elna_en
+    chown system system /sys/class/power_supply/cp-standalone/voltage_now
+    chown system system /sys/bus/iio/devices/iio:device5/in_index_sc8549_cp_enable_input
+    chmod 0644 /sys/class/power_supply/cp-standalone/voltage_now
+    chmod 0664 /sys/bus/iio/devices/iio:device5/in_index_sc8549_cp_enable_input
 
 service capsense_reset /vendor/bin/capsense_reset
     class core
