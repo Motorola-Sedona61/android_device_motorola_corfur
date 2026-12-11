@@ -12,9 +12,6 @@ KERNEL_PREBUILT_PATH := device/motorola/corfur-kernel/6.1
 SM6375_DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest-common.xml
 include device/motorola/sm6375-common/BoardConfigCommon.mk
 
-# Audio
-AUDIO_FEATURE_ENABLED_EXT_AMPLIFIER := true
-
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := corfur
 BOARD_KERNEL_CMDLINE += androidboot.hab.product=corfur
