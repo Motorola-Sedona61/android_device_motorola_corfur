@@ -277,7 +277,7 @@ vendor/etc/sensors/config/stk3a5x_0_DVT2.json
 vendor/etc/sensors/sns_reg_config
 
 # Thermal engine - configs
-vendor/etc/thermal-engine-rhodep.conf
+vendor/etc/thermal-engine-corfur.conf
 vendor/etc/thermal-engine.conf
 
 # Touchscreen firmware

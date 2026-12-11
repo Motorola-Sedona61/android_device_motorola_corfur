@@ -56,12 +56,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libets_teeclient_v2.so',
     ): blob_fixup()
         .replace_needed('libion.so', 'libion_qsecom_shim.so'),
-    # thermal-engine-v2 names its CPU frequency devices cpu-cluster%d, so the
-    # v1-era cpu0 and cpu6 actions match nothing and both CPU rules get
-    # rejected, leaving the CPU without thermal-engine mitigation. The kernel
-    # names Moto's quiet thermistor zone quiet-therm, the name the QTI thermal
-    # HAL looks up.
-    'vendor/etc/thermal-engine-rhodep.conf': blob_fixup()
+    'vendor/etc/thermal-engine-corfur.conf': blob_fixup()
         .regex_replace(r'\bquiet_therm\b', 'quiet-therm')
         .regex_replace(r'\bcpu0\b', 'cpu-cluster0')
         .regex_replace(r'\bcpu6\b', 'cpu-cluster1'),
