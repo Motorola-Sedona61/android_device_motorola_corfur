@@ -18,8 +18,6 @@ vendor/etc/acdbdata/adsp_avs_config.acdb
 vendor/firmware/aw882xx_pid_2113_acf.bin
 
 # Audio - legacy APR/Q6 calibration loader
-vendor/etc/sound_trigger_mixer_paths.xml
-vendor/etc/sound_trigger_platform_info.xml
 vendor/lib64/libacdb-fts.so
 vendor/lib64/libacdbloader.so
 vendor/lib64/libacdbrtac.so
