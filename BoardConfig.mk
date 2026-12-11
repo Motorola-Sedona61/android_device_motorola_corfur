@@ -9,6 +9,7 @@ DEVICE_PATH := device/motorola/corfur
 KERNEL_PREBUILT_PATH := device/motorola/corfur-kernel/6.1
 
 # Inherit from motorola sm6375-common
+SM6375_DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest-common.xml
 include device/motorola/sm6375-common/BoardConfigCommon.mk
 
 # Audio
@@ -20,11 +21,7 @@ BOARD_KERNEL_CMDLINE += androidboot.hab.product=corfur
 
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
-ODM_MANIFEST_SKUS += b d dn n
-ODM_MANIFEST_B_FILES := $(DEVICE_PATH)/sku/manifest_b.xml
-ODM_MANIFEST_D_FILES := $(DEVICE_PATH)/sku/manifest_d.xml
-ODM_MANIFEST_DN_FILES := $(DEVICE_PATH)/sku/manifest_dn.xml
-ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/sku/manifest_n.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
 # Kernel Modules
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(DEVICE_PATH)/modules.blocklist
